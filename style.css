@@ -1,0 +1,283 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    background: linear-gradient(to bottom, #f0f0f0, #ffffff);
+
+}
+
+.menu {
+    background-color: #8d0808;
+    /* cor de fundo do menu */
+    text-align: right;
+    /* coloque os itens a direita */
+    padding: 15px 0;
+    /*espaço interno */
+    position: fixed;
+    /*Menu fica fixo no topo ao rolar a pagina */
+    width: 100%;
+    /*Ocupa toda a largura */
+    top: 0;
+    /*fixa no topo*/
+    left: 0;
+    z-index: 10;
+    /* Fica acima do conteúdo */
+}
+
+.menu ul {
+    list-style: none;
+    /*Remove marcadores da lista*/
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    display: inline;
+    /* Itens lado a lado*/
+    margin: 0 15px;
+    /* Espaço entre os itens */
+}
+
+.menu a {
+    color: white;
+    /* Cor do texto*/
+    text-decoration: none;
+    /*remove sublinhado*/
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse*/
+.menu a:hover {
+    text-decoration: underline;
+    color: #3c00ff;
+    font-size: 18px;
+    transform: scale(1.1);
+}
+
+/* ---------- SEÇÃO SOBRE ---------- */
+.sobre {
+    background-color: #f4f4f4;
+    /* Fundo claro para destacar a seção */
+    padding: 80px 20px;
+    /* Espaçamento interno da seção */
+}
+
+/* Container principal que organiza colunas */
+.container-sobre {
+    display: flex;
+    /* Ativa o Flexbox para alinhar colunas lado a lado */
+    align-items: center;
+    /* Alinha verticalmente no centro */
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    gap: 40px;
+    /* Espaço entre imagem e texto */
+    flex-wrap: wrap;
+    /* Faz os elementos quebrarem linha em 
+    telas menores (responsivo) */
+}
+
+/* Coluna do texto */
+.sobre-texto {
+    max-width: 600px;
+    /* Limita largura do texto para melhor leitura */
+}
+
+/* Estilo do título principal da seção */
+.sobre-texto h2 {
+    color: #8d0808;
+    /* Cor vermelha do título */
+    margin-bottom: 20px;
+    /* Espaço abaixo do título */
+    font-size: 2em;
+    /* Tamanho maior do texto */
+}
+
+.sobre-texto h3 {
+    color: #8d0808;
+    margin-top: 30px;
+    /* Espaço acima do subtítulo */
+    margin-bottom: 20px;
+    /* Espaço abaixo do subtítulo */
+}
+
+/* Container dos cards de valores */
+.valores {
+    display: flex;
+    /* Flexbox para alinhar os cards */
+    flex-wrap: wrap;
+    /* Quebra de linha em telas menores */
+    gap: 20px;
+    /* Espaço entre os cards */
+}
+
+/* Cada card de valor */
+.valor-card {
+    background-color: white;
+    /* Fundo branco para destaque */
+    padding: 20px;
+    /* Espaço interno do card */
+    border-radius: 10px;
+    /* Bordas arredondadas */
+    flex: 1 1 200px;
+    /* Responsivo: ocupa espaço e se ajusta */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    /* Sombra leve */
+    transition: 0.3s;
+}
+
+/* Título do card */
+.valor-card h4 {
+    color: #8d0808;
+    /* Azul do título */
+    margin-bottom: 10px;
+    /* Espaço abaixo do título */
+
+}
+
+/* Texto do card */
+.valor-card p {
+    font-size: 0.95em;
+    /* Tamanho da fonte um pouco menor */
+    line-height: 1.4;
+    /* Espaçamento entre linhas para melhor leitura */
+}
+
+.valor-card:hover {
+    transform: scale(1.05);
+    border: 2px solid #8d0808;
+    transform: translateY(-10px);
+}
+
+.card-principal {
+    background-color: white;
+    /* Fundo branco para destaque */
+    padding: 20px;
+    /* Espaço interno do card */
+    border-radius: 10px;
+    /* Bordas arredondadas */
+    flex: 1 1 200px;
+    /* Responsivo: ocupa espaço e se ajusta */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    /* Sombra leve */
+    transition: 0.3s;
+    border: 2px solid transparent;
+
+}
+
+.card-principal h2 {
+    color: #8d0808;
+    /* Azul do título */
+    margin-bottom: 10px;
+    /* Espaço abaixo do título */
+}
+
+.card-principal p {
+    font-size: 0.95em;
+    /* Tamanho da fonte um pouco menor */
+    line-height: 1.4;
+    /* Espaçamento entre linhas para melhor leitura */
+}
+
+.card-principal:hover {
+    transform: scale(1.02);
+    border: 2px solid #8d0808;
+    transform: translateY(-4px);
+}
+
+
+footer {
+    background-color: #8d0808;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+.hero {
+    position: relative;
+    /* Necessário para posicionar o conteúdo 
+    sobre a imagem */
+    width: 100%;
+
+    /* Ocupa toda ou parcial a altura da tela */
+    overflow: hidden;
+    /* Evita que a imagem ultrapasse a seção */
+}
+
+/* Imagem do banner */
+.hero-img {
+    width: 100%;
+    /* Ocupa toda a largura */
+    height: 100%;
+    /* Ocupa toda a altura da seção */
+    object-fit: cover;
+    /* Corta e ajusta a imagem proporcionalmente */
+    margin-top: 45px;
+}
+
+/* Coluna da imagem */
+.sobre-imagem img {
+    width: 100%;
+    /* Ocupa toda largura disponível da coluna */
+    max-width: 400px;
+    /* Limita o tamanho máximo da imagem */
+    border-radius: 12px;
+    /* Bordas arredondadas */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    /* Sombra leve */
+    transition: 0.3s;
+}
+
+.sobre-imagem img:hover {
+    transform: scale(1.05);
+    border: 2px solid #8d0808;
+    transform: translateY(-10px);
+}
+
+@media (max-width: 768px) {
+    .container-sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .galeria img {
+        max-width: 90%;
+        margin: 10px auto;
+    }
+}
+
+.galeria {
+    text-align: center;
+}
+
+.galeria img {
+    border-radius: 12px;
+    /* Bordas arredondadas */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    /* Sombra leve */
+    max-width: 400px;
+    /* Limita o tamanho máximo da imagem */
+    margin: 45px;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    border: 2px solid #8d0808;
+    transform: translateY(-10px);
+}
+
+.fotos {
+    padding: 25px;
+}
+
+.eu {
+    padding: 50px;
+}
+
+.sobre-mim {
+    padding: 150px;
+}
